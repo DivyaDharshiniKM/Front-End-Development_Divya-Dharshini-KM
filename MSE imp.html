@@ -1,0 +1,31 @@
+<html>
+<head>
+    <title>Dom</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1 id="head">login form</h1>
+    <form>
+        <label>username:</label>
+        <input type="text" name="uname" id="v1"><br><br>
+        <label>password:</label>
+        <input type="password"name="pwd" id="v2"><br><br>
+        <button onclick="login()"type="button">login</button>
+        <p id="result"></p>
+    </form>
+    <script>
+      function login(){
+        let uname = document.getElementById('v1').value;
+        let pwd = document.getElementById('v2').value;
+if(uname=="divya" && pwd=="1234" ){
+document.getElementById('result').innerHTML = "login successfully"
+result.style.color="green";
+}else{
+document.getElementById('result').innerHTML = "login failed"
+result.style.color="red";}
+     };
+    </script>
+</body>
+</html>

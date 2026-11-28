@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Online Shop</title>
+  <link rel="stylesheet" href="Ecommerce.css">
+</head>
+<body>
+
+  <h1>Online Shop</h1>
+
+  <div class="menu">
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('categories')">Categories</button>
+    <button onclick="showAll()">Products</button>
+    <button onclick="showPage('cart')">Cart (<span id="count">0</span>)</button>
+  </div>
+
+  <hr>
+
+  
+  <div id="home" class="page">
+    <h2>Welcome to Online Shop</h2>
+    <p>Buy your favourite products here.</p>
+  </div>
+
+  
+  <div id="categories" class="page">
+    <h2>Categories</h2>
+    <button onclick="showCategory('Mobile')">Mobile</button>
+    <button onclick="showCategory('Clothes')">Clothes</button>
+    <button onclick="showCategory('Books')">Books</button>
+  </div>
+
+  
+  <div id="products" class="page">
+    <h2>Products</h2>
+    <div id="productList"></div>
+  </div>
+
+  
+  <div id="details" class="page">
+    <h2>Product Details</h2>
+    <div id="detailBox"></div>
+  </div>
+
+ 
+  <div id="cart" class="page">
+    <h2>Cart</h2>
+    <div id="cartList"></div>
+    <h3>Total = Rs. <span id="total">0</span></h3>
+  </div>
+
+  <script src="Ecommerce.js"></script>
+</body>
+</html>

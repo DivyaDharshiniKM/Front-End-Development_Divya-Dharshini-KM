@@ -1,0 +1,51 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+h1 {
+  background-color: lightblue;
+  padding: 15px;
+  margin: 0;
+}
+
+.menu {
+  padding: 10px;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 4px;
+  cursor: pointer;
+}
+
+.page {
+  display: none;
+  padding: 20px;
+}
+
+
+#home {
+  height: 400px;
+  background-color: lightyellow;
+  padding-top: 120px;
+}
+
+.product {
+  display: inline-block;
+  border: 1px solid black;
+  width: 170px;
+  padding: 10px;
+  margin: 10px;
+}
+
+.picture {
+  font-size: 50px;
+}
+
+#detailBox {
+  border: 1px solid black;
+  width: 300px;
+  margin: auto;
+  padding: 15px;
+}

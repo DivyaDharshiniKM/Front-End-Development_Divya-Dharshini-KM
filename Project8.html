@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Student Result Dashboard</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f3f7ff;
+        margin: 0;
+    }
+
+    .navbar {
+        background-color: #1e3a8a;
+        color: white;
+        text-align: center;
+        padding: 10px;
+    }
+
+    form {
+        background-color: #dbeafe;
+        width: 340px;
+        margin: 30px auto;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(30, 58, 138, 0.3);
+    }
+
+    label {
+        display: inline-block;
+        width: 110px;
+        color: #172554;
+        font-weight: bold;
+    }
+
+    input {
+        padding: 6px;
+        border: 1px solid #93c5fd;
+        border-radius: 4px;
+    }
+
+    button {
+        background-color: #db2777;
+        color: white;
+        padding: 8px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #be185d;
+    }
+
+    #para {
+        background-color: #fce7f3;
+        color: #831843;
+        width: 340px;
+        margin: 30px auto;
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    #para:empty {
+        display: none;
+    }
+
+    .box {
+    background-color: transparent;
+    margin: 20px 0;
+    padding: 15px;
+    text-align: center;
+}
+
+    .box span {
+        display: inline-block;
+        background-color: #2563eb;
+        color: white;
+        margin: 5px;
+        padding: 8px 15px;
+        border-radius: 5px;
+    }
+
+    .footer {
+        background-color: #1e3a8a;
+        color: white;
+        text-align: center;
+        padding: 5px;
+    }
+</style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>Student Result Dashboard</h2>
+    </div>
+
+    <form onsubmit="check(); return false;">
+
+        <label>Student Name</label>
+        <input type="text" name="n1" id="i1">
+        <br><br>
+
+        <label>Enter Reg</label>
+        <input type="number" name="n2" id="i2">
+        <br><br>
+
+        <label>Std Marks</label>
+        <input type="number" name="n3" id="i3">
+        <br><br>
+
+        <label>CSS Marks</label>
+        <input type="number" name="n4" id="i4">
+        <br><br>
+
+        <label>HTML Marks</label>
+        <input type="number" name="n5" id="i5">
+        <br><br>
+
+        <button type="submit">Result</button>
+        <button type="reset" onclick="document.getElementById('para').innerHTML = ''">Reset</button>
+
+    </form>
+
+    <p id="para"></p>
+
+    <div class="box">
+        <h3>1) Courses:</h3>
+        <span>MCA</span>
+        <span>BCA</span>
+    </div>
+
+    <div class="box">
+        <h3>2) Specializations:</h3>
+        <span>AIML</span>
+        <span>GAMEDEV</span>
+        <span>CYBER</span>
+        <span>DATASCIENCE</span>
+        <span>GEN AI</span>
+    </div>
+
+    <div class="footer">
+        <p> Sai Muthu Ganesh</p>
+    </div>
+
+    <script>
+
+        function check() {
+
+            let n1 = document.getElementById("i1").value;
+            let n2 = document.getElementById("i2").value;
+
+            let n3 = Number(document.getElementById("i3").value);
+            let n4 = Number(document.getElementById("i4").value);
+            let n5 = Number(document.getElementById("i5").value);
+
+            let total = n3 + n4 + n5;
+
+            let avg = total / 3;
+
+            let percentage = (total / 300) * 100;
+
+            let grade;
+
+            if (avg >= 80) {
+                grade = "A";
+            }
+            else if (avg >= 60) {
+                grade = "B";
+            }
+            else if (avg >= 50) {
+                grade = "C";
+            }
+            else if (avg >= 40) {
+                grade = "D";
+            }
+            else {
+                grade = "Fail";
+            }
+
+            document.getElementById("para").innerHTML =
+                "<h1>Student Detail</h1>" +
+                "<b>Student Name:</b> " + n1 + "<br>" +
+                "<b>Registration No:</b> " + n2 + "<br>" +
+                "<b>Student Marks:</b> " + n3 + "<br>" +
+                "<b>CSS Marks:</b> " + n4 + "<br>" +
+                "<b>HTML Marks:</b> " + n5 + "<br>" +
+                "<b>Total Marks:</b> " + total + "/300<br>" +
+                "<b>Average:</b> " + avg.toFixed(2) + "<br>" +
+                "<b>Percentage:</b> " + percentage.toFixed(2) + "%<br>" +
+                "<b>Grade:</b> " + grade;
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Event</title>
+<style>
+
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+nav {
+  background: navy;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.banner {
+  background: lightblue;
+  text-align: center;
+  padding: 30px;
+}
+
+h2 {
+  color: navy;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 1px solid black;
+  padding: 8px;
+}
+
+.card {
+  border: 1px solid gray;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+form input {
+  display: block;
+  margin: 10px 0;
+  padding: 5px;
+  width: 200px;
+}
+
+footer {
+  background: navy;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+
+@media (max-width: 500px) {
+  .banner h1 {
+    font-size: 20px;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#details">Details</a>
+  <a href="#schedule">Schedule</a>
+  <a href="#speakers">Speakers</a>
+  <a href="#register">Register</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="banner">
+  <h1>TechFest 2026</h1>
+  <p>College Technical Event</p>
+</div>
+
+<h2 id="details">Event Details</h2>
+<p>Date: 07 October 2026</p>
+<p>Venue: College Auditorium</p>
+
+<h2 id="schedule">Schedule</h2>
+<table>
+  <tr><th>Time</th><th>Activity</th></tr>
+  <tr><td>9:00 AM</td><td>Inauguration</td></tr>
+  <tr><td>11:00 AM</td><td>Guest Talk</td></tr>
+  <tr><td>1:00 PM</td><td>Workshop</td></tr>
+</table>
+
+<h2 id="speakers">Speakers</h2>
+<div class="card">
+  <h3>Mr. Ravi Kumar</h3>
+  <p>AI Engineer</p>
+</div>
+<div class="card">
+  <h3>Ms. Anjali Sharma</h3>
+  <p>Web Developer</p>
+</div>
+
+<h2 id="register">Registration</h2>
+<form>
+  <input type="text" placeholder="Name">
+  <input type="email" placeholder="Email">
+  <button type="submit">Register</button>
+</form>
+
+<h2 id="contact">Contact</h2>
+<p>Email: alliance@college.edu</p>
+<p>Phone: 9876543210</p>
+
+<footer>
+  <p>&copy; 2026 TechFest</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,2 @@
+node -v  ---To check version
+npm init  ---node packager manager used for package manager

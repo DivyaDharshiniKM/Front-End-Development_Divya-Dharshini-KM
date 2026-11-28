@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Company</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #222;
+        }
+
+        /* Header */
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0 0 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 8px;
+            padding: 8px 12px;
+            display: inline-block;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        /* Full screen sections */
+        #hero,
+        section {
+            min-height: 100vh;
+            width: 100%;
+            box-sizing: border-box;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            padding: 60px 10%;
+        }
+
+        /* Home */
+        #hero {
+            background-color: #7777cc;
+            color: white;
+        }
+
+        #hero h2 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        #hero p {
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+            font-size: 18px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            background-color: white;
+            color: #5555aa;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #eeeeee;
+        }
+
+        /* About */
+        #about {
+            background-color: white;
+        }
+
+        #about p {
+            max-width: 800px;
+            margin: 15px auto;
+            line-height: 1.7;
+            font-size: 17px;
+        }
+
+        section h2 {
+            color: #333;
+            font-size: 35px;
+            margin-bottom: 30px;
+        }
+
+        /* Products */
+        #products {
+            background-color: #e8e8ff;
+        }
+
+        .product-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .product-card {
+            background-color: white;
+            width: 220px;
+            min-height: 220px;
+            padding: 25px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-card h3 {
+            color: #5555aa;
+            font-size: 22px;
+        }
+
+        .product-card p {
+            line-height: 1.5;
+        }
+
+        /* Services */
+        #services {
+            background-color: white;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .service-card {
+            background-color: #333;
+            color: white;
+            width: 220px;
+            min-height: 220px;
+            padding: 25px;
+            border-radius: 10px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .service-card h3 {
+            color: #ff99cc;
+            font-size: 22px;
+        }
+
+        .service-card p {
+            line-height: 1.5;
+        }
+
+        /* Careers */
+        #jobs {
+            background-color: #ffd6e8;
+        }
+
+        #jobs p {
+            max-width: 750px;
+            margin: 0 auto;
+            line-height: 1.7;
+            font-size: 18px;
+        }
+
+        /* Contact */
+        #contact {
+            background-color: #eeeeff;
+        }
+
+        .contact-box {
+            background-color: white;
+            width: 100%;
+            max-width: 550px;
+            padding: 30px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-box p {
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+
+            header {
+                padding: 15px 10px;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+
+            nav a {
+                margin: 3px;
+                padding: 6px;
+                font-size: 14px;
+            }
+
+            #hero h2 {
+                font-size: 32px;
+            }
+
+            #hero p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 50px 20px;
+            }
+
+            section h2 {
+                font-size: 28px;
+            }
+
+            .product-card,
+            .service-card {
+                width: 90%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Apple Portfolio</h1>
+
+        <nav>
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#services">Services</a>
+            <a href="#jobs">Careers</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+    <div id="hero">
+
+        <h2>Sai Muthu Ganesh</h2>
+
+        <p>
+            Apple Inc. is a technology company that makes different
+            products, software and services. Apple is known for making
+            simple and useful technology for people.
+        </p>
+
+        <a href="#about" class="btn">Know More</a>
+
+    </div>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <h2>About Apple</h2>
+
+        <p>
+            Apple Inc. is an American technology company based in
+            Cupertino, California. It was started by Steve Jobs,
+            Steve Wozniak and Ronald Wayne in 1976.
+        </p>
+
+        <p>
+            Apple makes hardware, software and online services.
+            Its products are used by people all over the world.
+        </p>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section id="products">
+
+        <h2>Apple Products</h2>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <h3>iPhone</h3>
+                <p>
+                    iPhone is a smartphone made by Apple.
+                    It has many useful features and a modern design.
+                </p>
+            </div>
+
+            <div class="product-card">
+                <h3>MacBook</h3>
+                <p>
+                    MacBook is a laptop made by Apple.
+                    It can be used for study, work and entertainment.
+                </p>
+            </div>
+
+            <div class="product-card">
+                <h3>iPad</h3>
+                <p>
+                    iPad is a tablet that can be used for
+                    studying, drawing, watching videos and more.
+                </p>
+            </div>
+
+            <div class="product-card">
+                <h3>Apple Watch</h3>
+                <p>
+                    Apple Watch is a smartwatch that can show
+                    notifications and track fitness activities.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+    <section id="services">
+
+        <h2>Apple Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>iCloud</h3>
+                <p>
+                    iCloud helps users store photos, files and
+                    other information online.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Apple Music</h3>
+                <p>
+                    Apple Music is a music streaming service
+                    with many songs and playlists.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Apple TV+</h3>
+                <p>
+                    Apple TV+ is a streaming service with
+                    movies and TV shows.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CAREERS -->
+    <section id="jobs">
+
+        <h2>Careers at Apple</h2>
+
+        <p>
+            Apple has jobs in software, hardware, design,
+            marketing, business and many other areas.
+        </p>
+
+        <a href="#contact" class="btn">Join Apple</a>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-box">
+
+            <p><b>Company:</b> Apple Inc.</p>
+
+            <p><b>Headquarters:</b> Cupertino, California, USA</p>
+
+            <p><b>Email:</b> contact@apple.com</p>
+
+            <p><b>Website:</b> www.apple.com</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 Apple Inc.</p>
+        <p>Think Different.</p>
+
+    </footer>
+
+</body>
+</html>

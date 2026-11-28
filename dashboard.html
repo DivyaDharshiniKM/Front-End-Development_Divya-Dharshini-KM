@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Result</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: purple;
+            color: white;
+            padding: 15px;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /* Main */
+        .main {
+            display: flex;
+            padding: 30px;
+            background-color: white;
+        }
+
+        .form {
+            width: 60%;
+        }
+
+        .image {
+            width: 40%;
+            background-image: url("student.jpg");
+            background-size: cover;
+            height: 350px;
+            text-align: center;
+        }
+
+        label {
+            display: inline-block;
+            width: 220px;
+            margin: 10px;
+        }
+
+        input {
+            padding: 7px;
+            border: 1px solid gray;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            background-color: purple;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+
+        #p1 {
+            background-color: #eee;
+            padding: 15px;
+            width: 80%;
+        }
+
+        /* Courses */
+        .courses {
+            padding: 20px;
+            background-color: #ddd;
+        }
+
+        .course {
+            display: inline-block;
+            width: 150px;
+            font-weight: bold;
+        }
+
+        /* Specializations */
+        .special {
+            padding: 20px;
+            background-color: white;
+        }
+
+        .special span {
+            margin-right: 25px;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: purple;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        🎓 Student Result Dashboard
+    </div>
+
+    <div class="main">
+
+        <!-- Form -->
+        <div class="form">
+
+            <h2>Student Details</h2>
+
+            <form>
+
+                <label>Student Name</label>
+                <input type="text" id="i1">
+                <br>
+
+                <label>Student Registration Number</label>
+                <input type="number" id="i2">
+                <br>
+
+                <label>HTML Marks</label>
+                <input type="number" id="i3">
+                <br>
+
+                <label>CSS Marks</label>
+                <input type="number" id="i4">
+                <br>
+
+                <label>JavaScript Marks</label>
+                <input type="number" id="i5">
+                <br>
+
+                <button type="button" onclick="Check()">Result</button>
+
+                <button type="reset">Reset</button>
+
+                <p id="p1"></p>
+
+            </form>
+        </div>
+
+        <!-- Background Image -->
+        <div class="image">
+            <h2>Background Image</h2>
+        </div>
+
+    </div>
+
+    <!-- Courses -->
+    <div class="courses">
+
+        <h3>1) Courses:</h3>
+
+        <div class="course">
+            MCA
+        </div>
+
+        <div class="course">
+            BCA
+        </div>
+
+    </div>
+
+    <!-- Specializations -->
+    <div class="special">
+
+        <h3>2) Specializations:</h3>
+
+        <span>AIML</span>
+        <span>GAMEDEV</span>
+        <span>CYBER</span>
+        <span>DATASCIENCE</span>
+        <span>GEN AI</span>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        Footer
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script>
+
+        function Check() {
+
+            let n1 = document.getElementById("i1").value;
+            let n2 = document.getElementById("i2").value;
+
+            let n3 = Number(document.getElementById("i3").value);
+            let n4 = Number(document.getElementById("i4").value);
+            let n5 = Number(document.getElementById("i5").value);
+
+            let total = n3 + n4 + n5;
+
+            let average = total / 3;
+
+            let percentage = (total / 300) * 100;
+
+            let grade;
+
+            if (average >= 80) {
+                grade = "A";
+            }
+            else if (average >= 60) {
+                grade = "B";
+            }
+            else if (average >= 40) {
+                grade = "C";
+            }
+            else {
+                grade = "D";
+            }
+
+            let status;
+
+            if (average >= 40) {
+                status = "Pass";
+            }
+            else {
+                status = "Fail";
+            }
+
+            document.getElementById("p1").innerHTML =
+                "<h2>Student Result</h2>" +
+                "Student Name: " + n1 + "<br>" +
+                "Student Registration Number: " + n2 + "<br>" +
+                "HTML Marks: " + n3 + "<br>" +
+                "CSS Marks: " + n4 + "<br>" +
+                "JavaScript Marks: " + n5 + "<br>" +
+                "Total: " + total + "<br>" +
+                "Average: " + average.toFixed(2) + "<br>" +
+                "Percentage: " + percentage.toFixed(2) + "<br>" +
+                "Grade: " + grade + "<br>" +
+                "Status: " + status;
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transitions and Animations</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 30px;
+        }
+
+        button {
+            width: 100px;
+            height: 50px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            color: white;
+            cursor: pointer;
+            transition: 1s;
+        }
+
+        .btn1 {
+            background-color: red;
+        }
+
+        .btn1:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        .btn2 {
+            background-color: blue;
+        }
+
+        .btn2:hover {
+            width: 180px;
+        }
+
+        .btn3 {
+            background-color: purple;
+        }
+
+        .btn3:hover {
+            border-radius: 50%;
+        }
+
+        .btn4 {
+            background-color: orange;
+        }
+
+        .btn4:hover {
+            box-shadow: 0 0 15px black;
+        }
+
+        .btn5 {
+            background-color: teal;
+        }
+
+        .btn5:hover {
+            transform: rotate(180deg);
+        }
+
+        .btn6 {
+            background-color: black;
+        }
+
+        .btn6:hover {
+            letter-spacing: 4px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            margin-top: 30px;
+        }
+
+        .scale-box {
+            background-color: red;
+            animation: scaleAnimation 2s infinite alternate;
+        }
+
+        @keyframes scaleAnimation {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(0.4);
+            }
+        }
+
+        .loader {
+            width: 80px;
+            height: 80px;
+            border: 8px solid red;
+            border-top: 8px solid green;
+            border-radius: 50%;
+            margin-top: 30px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .bounce-box {
+            background-color: green;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            50% {
+                transform: translateY(-40px);
+            }
+        }
+
+        .fade-box {
+            background-color: blue;
+            animation: fade 2s infinite;
+        }
+
+        @keyframes fade {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        .slide-box {
+            background-color: orange;
+            position: relative;
+            animation: slide 2s infinite alternate;
+        }
+
+        @keyframes slide {
+            from {
+                left: 0;
+            }
+
+            to {
+                left: 200px;
+            }
+        }
+
+        .color-box {
+            background-color: purple;
+            animation: colorChange 3s infinite;
+        }
+
+        @keyframes colorChange {
+            50% {
+                background-color: pink;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Transitions and Animations</h1>
+
+    <button class="btn1">Scale</button>
+    <button class="btn2">Width</button>
+    <button class="btn3">Circle</button>
+    <button class="btn4">Shadow</button>
+    <button class="btn5">Rotate</button>
+    <button class="btn6">Text</button>
+
+    <div class="box scale-box"></div>
+    <div class="loader"></div>
+    <div class="box bounce-box"></div>
+    <div class="box fade-box"></div>
+    <div class="box slide-box"></div>
+    <div class="box color-box"></div>
+</body>
+</html>
